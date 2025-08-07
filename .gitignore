@@ -1,0 +1,10 @@
+Saved/
+Intermediate/
+DerivedDataCache/
+Binaries/
+Build/
+.vs/
+.vsconfig
+steam_appid.txt
+*.sln
+output.log
